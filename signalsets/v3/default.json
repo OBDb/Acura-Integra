@@ -87,7 +87,7 @@
   "signals": [
     {"id": "INTEGRA_BRK_P", "path": "Electrical", "fmt": {"bix": 56, "len": 16, "max": 120, "add": -25, "unit": "bars" }, "name": "Brake pressure"}
   ]},
-{ "hdr": "DA28", "rax": "28", "cmd": {"22": "4006"}, "freq": 60, "dbgfilter": { "to": 2022, "years": [2024, 2025], "from": 2027 },
+{ "hdr": "DA28", "rax": "28", "cmd": {"22": "4006"}, "freq": 60, "dbgfilter": { "to": 2022, "years": [2025], "from": 2027 },
   "signals": [
     {"id": "INTEGRA_RAW_28_4006", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 28 22 4006", "description": "Captured to learn this reply's layout. Its listed contents: Diagnostic support/status block (unconfirmed)."}
   ]},
