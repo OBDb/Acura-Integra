@@ -47,7 +47,7 @@
     {"id": "INTEGRA_MIS_3", "path": "Engine", "fmt": {"bix": 304, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count, cylinder 3"},
     {"id": "INTEGRA_MIS_4", "path": "Engine", "fmt": {"bix": 320, "len": 16, "max": 65535, "unit": "scalar" }, "name": "Misfire count, cylinder 4"}
   ]},
-{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2666"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2666"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2026 },
   "signals": [
     {"id": "INTEGRA_EOT_VAR_3", "path": "Engine", "fmt": {"bix": 88,  "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature, variant 3"},
     {"id": "INTEGRA_EOT_VAR_4", "path": "Engine", "fmt": {"bix": 112, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature, variant 4"}
@@ -87,7 +87,7 @@
   "signals": [
     {"id": "INTEGRA_BRK_P", "path": "Electrical", "fmt": {"bix": 56, "len": 16, "max": 120, "add": -25, "unit": "bars" }, "name": "Brake pressure"}
   ]},
-{ "hdr": "DA28", "rax": "28", "cmd": {"22": "4006"}, "freq": 60, "dbgfilter": { "to": 2022, "years": [2025], "from": 2027 },
+{ "hdr": "DA28", "rax": "28", "cmd": {"22": "4006"}, "freq": 60, "dbgfilter": { "to": 2022, "from": 2027 },
   "signals": [
     {"id": "INTEGRA_RAW_28_4006", "path": "ECU", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 28 22 4006", "description": "Captured to learn this reply's layout. Its listed contents: Diagnostic support/status block (unconfirmed)."}
   ]},
