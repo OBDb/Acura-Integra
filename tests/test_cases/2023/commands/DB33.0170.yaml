@@ -107,9 +107,9 @@ test_cases:
     18DAF1102113000000000255
 - expected_values:
     BP_A: BP_A_CL
-    BP_A_ACT: 114.03125
+    BP_A_ACT: 106.34375
     BP_A_ACT_SUP: 1
-    BP_A_CMD: 111
+    BP_A_CMD: 111.25
     BP_A_CMD_SUP: 1
     BP_A_SUP: 1
     BP_B_ACT: 0
@@ -118,8 +118,8 @@ test_cases:
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    18DAF110100C4170070DE00E
-    18DAF1102141000000000255
+    18DAF110100C4170070DE80D
+    18DAF110214B000000000255
 - expected_values:
     BP_A: BP_A_CL
     BP_A_ACT: 136
